@@ -1,66 +1,100 @@
-# PHP Assignment 4
-SportsPro Technical Support Application
+🚀 PHP Assignment 4
+🛠️ SportsPro Technical Support System
 
-How I Created This Application
+Welcome to my PHP & MySQL project!
+This application was developed as part of my course assignment to demonstrate database integration, CRUD operations, and web application structure using PHP.
 
-Created the MySQL database using the provided tech_support.sql file in phpMyAdmin.
+📌 Project Overview
 
-Built the project structure using folders for:
+The SportsPro Technical Support System allows different users to manage products and support incidents.
 
-db (database connection)
+👨‍💼 Administrator Features
 
-views (header and footer layout)
+Manage Products (Add / Delete)
 
-incidents
+Manage Technicians (Add / Delete)
 
-registrations
+Manage Customers (Search / Update)
 
-admin
+Create Incidents
 
-Connected the application to the database using PDO in database.php.
+Assign Incidents
 
-Created pages for:
+Display Incidents
 
-Managing products
+👨‍🔧 Technician Features
 
-Managing technicians
+Update Assigned Incidents
 
-Managing customers
+👤 Customer Features
 
-Creating and assigning incidents
+Register Products for Support
 
-Registering products
+💻 Technologies Used
 
-Added form validation to ensure required fields are entered.
+PHP (Server-side logic)
 
-Used Bootstrap to style the pages and keep the layout clean.
+MySQL (Database)
 
-Tested the application on localhost using XAMPP.
+phpMyAdmin (Database management)
 
-Uploaded the project to GitHub using Git commands.
+PDO (Secure database connection)
 
-How to Run the Application
+Bootstrap (Responsive design)
 
-Start XAMPP (Apache and MySQL).
+Git & GitHub (Version control)
 
-Open phpMyAdmin.
+🗄️ Database Setup
 
-Create a database named tech_support.
+1️⃣ Start XAMPP (Apache + MySQL)
+2️⃣ Open phpMyAdmin
+3️⃣ Create a database named:
 
-Import the tech_support.sql file.
+tech_support or tech_support1
 
-Features
 
-Add and delete products
+4️⃣ Import the provided:
 
-Add and delete technicians
+tech_support.sql
 
-Search and update customers
 
-Create incidents
+5️⃣ Make sure the database name matches database.php
 
-Assign incidents to technicians
+▶️ How to Run the Project
 
-Display and update incidents
+Place the project folder inside:
 
-Register products for customers
+htdocs
+
+
+Start Apache and MySQL in XAMPP
+
+Open your browser and go to:
+
+http://localhost/PHP
+
+🧠 What I Learned
+
+How to connect PHP to MySQL using PDO
+
+How to perform CRUD operations
+
+How to validate form inputs
+
+How to organize a project using folders and modules
+
+How to manage a project using Git & GitHub
+
+🎯 Assignment Focus
+
+This project focuses on:
+
+Database integration
+
+Form validation
+
+Multi-page navigation
+
+Structured PHP coding
+
+Clean Bootstrap layout
